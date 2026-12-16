@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Mohammed Farhan — AI Researcher &amp; Developer</title>
+  <desc id="desc">A glowing, animated digital landscape with Farhan's name and focus.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#080c1a"/>
+      <stop offset=".55" stop-color="#11102b"/>
+      <stop offset="1" stop-color="#071724"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#00e5ff"/>
+      <stop offset=".52" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#ff2d95"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#00e5ff" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#90a4d4" stroke-opacity=".09"/>
+    </pattern>
+    <filter id="soft-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .float { animation: float 5s ease-in-out infinite; }
+      .float-late { animation: float 6s ease-in-out -2s infinite; }
+      .orbit { transform-origin: 1000px 150px; animation: orbit 18s linear infinite; }
+      .pulse { animation: pulse 3s ease-in-out infinite; }
+      .sweep { animation: sweep 6s ease-in-out infinite; }
+      @keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-9px) } }
+      @keyframes orbit { to { transform: rotate(360deg) } }
+      @keyframes pulse { 0%,100% { opacity: .48 } 50% { opacity: 1 } }
+      @keyframes sweep { 0%,15% { transform: translateX(-420px); opacity: 0 } 35% { opacity: .55 } 65%,100% { transform: translateX(820px); opacity: 0 } }
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="24" fill="url(#grid)"/>
+  <ellipse cx="1000" cy="145" rx="300" ry="210" fill="url(#glow)"/>
+  <g fill="none" stroke="url(#accent)" opacity=".55">
+    <ellipse class="orbit" cx="1000" cy="150" rx="210" ry="66" stroke-width="1.5"/>
+    <ellipse class="orbit" cx="1000" cy="150" rx="210" ry="66" stroke-width="1" transform="rotate(60 1000 150)"/>
+    <ellipse class="orbit" cx="1000" cy="150" rx="210" ry="66" stroke-width="1" transform="rotate(120 1000 150)"/>
+  </g>
+  <circle class="pulse" cx="1000" cy="150" r="52" fill="none" stroke="#00e5ff" stroke-width="1" opacity=".8"/>
+  <circle class="float" cx="1000" cy="150" r="34" fill="#121b35" stroke="url(#accent)" stroke-width="2" filter="url(#soft-glow)"/>
+  <path d="M984 160v-20l16-10 16 10v20l-16 10z" fill="none" stroke="#e7faff" stroke-width="2"/>
+  <circle class="float-late" cx="895" cy="82" r="3" fill="#00e5ff" filter="url(#soft-glow)"/>
+  <circle class="float" cx="1095" cy="220" r="4" fill="#ff2d95" filter="url(#soft-glow)"/>
+  <circle class="pulse" cx="1115" cy="90" r="2.5" fill="#a78bfa"/>
+  <g class="float">
+    <text x="78" y="106" fill="#8b9bbd" font-family="JetBrains Mono,monospace" font-size="14" letter-spacing="3">AI RESEARCHER  /  CREATIVE DEVELOPER</text>
+    <text x="74" y="174" fill="#f3f6ff" font-family="Arial,Helvetica,sans-serif" font-size="56" font-weight="700" letter-spacing="-2">Mohammed Farhan</text>
+    <rect x="78" y="200" width="74" height="3" rx="2" fill="url(#accent)"/>
+    <text x="78" y="237" fill="#b9c5df" font-family="Arial,Helvetica,sans-serif" font-size="18">Building AI that looks and feels real.</text>
+  </g>
+  <rect class="sweep" x="0" y="0" width="120" height="300" fill="url(#accent)" opacity=".2" transform="skewX(-20)"/>
+  <rect x=".75" y=".75" width="1198.5" height="298.5" rx="23.25" fill="none" stroke="#aab8e8" stroke-opacity=".2" stroke-width="1.5"/>
+</svg>

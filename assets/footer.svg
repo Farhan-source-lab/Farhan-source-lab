@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-labelledby="title">
+  <title id="title">Let's build something real</title>
+  <defs>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop stop-color="#00e5ff"/>
+      <stop offset=".5" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#ff2d95"/>
+    </linearGradient>
+    <style>
+      .wave { animation: wave 7s ease-in-out infinite alternate; }
+      .title { animation: glow 3s ease-in-out infinite; }
+      @keyframes wave { to { transform: translateX(-40px) } }
+      @keyframes glow { 50% { opacity: .72 } }
+    </style>
+  </defs>
+  <path d="M0 64C190 8 310 112 520 54s340-43 680 12v44H0z" fill="#10152b" opacity=".8"/>
+  <path class="wave" d="M0 74C180 18 320 116 530 64s350-50 710 4" fill="none" stroke="url(#line)" stroke-width="2"/>
+  <text class="title" x="600" y="68" text-anchor="middle" fill="#eaf7ff" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700">Let's build something real</text>
+</svg>

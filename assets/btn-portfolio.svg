@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="52" viewBox="0 0 190 52" role="img" aria-labelledby="title">
+  <title id="title">Visit my portfolio</title>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop stop-color="#112437"/>
+      <stop offset="1" stop-color="#191936"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" x2="1">
+      <stop stop-color="#00e5ff"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <style>
+      .shine { animation: shine 3.5s ease-in-out infinite; }
+      @keyframes shine { 0%,70%,100% { opacity: 0 } 35% { opacity: .7 } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="188" height="50" rx="15" fill="url(#bg)" stroke="url(#edge)" stroke-width="1.5"/>
+  <path class="shine" d="M20 2h30L94 50H64z" fill="#fff" opacity="0"/>
+  <path d="M26 19h14v14H26zM30 15h14v14" fill="none" stroke="#00e5ff" stroke-width="1.7" stroke-linejoin="round"/>
+  <text x="58" y="32" fill="#effaff" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">PORTFOLIO</text>
+  <path d="M155 26h13m-5-5 5 5-5 5" fill="none" stroke="#a78bfa" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
