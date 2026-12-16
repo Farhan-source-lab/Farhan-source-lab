@@ -1,0 +1,64 @@
+<svg viewBox="0 0 900 210" width="100%" height="210" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F19" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <style>
+      0,700;1,500&amp;family=Cinzel:wght@600;700&amp;display=swap');
+
+      .calligraphy-flourish {
+        fill: none;
+        stroke: url(#goldAccent);
+        stroke-width: 2.2;
+        stroke-linecap: round;
+        stroke-dasharray: 620;
+        stroke-dashoffset: 620;
+        animation: drawStroke 2.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+
+      .hero-name {
+        font-family: 'Cinzel', 'Cormorant Garamond', Georgia, serif;
+        font-size: 44px;
+        font-weight: 700;
+        fill: #F8FAFC;
+        letter-spacing: 6px;
+        opacity: 0;
+        animation: revealUp 1.2s ease-out 0.4s forwards;
+      }
+
+      .hero-role {
+        font-family: 'Cormorant Garamond', Georgia, serif;
+        font-size: 16px;
+        font-weight: 600;
+        fill: #94A3B8;
+        letter-spacing: 4.5px;
+        opacity: 0;
+        animation: revealUp 1.2s ease-out 0.9s forwards;
+      }
+
+      @keyframes drawStroke {
+        to { stroke-dashoffset: 0; }
+      }
+
+      @keyframes revealUp {
+        0% { opacity: 0; transform: translateY(14px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+    </style>
+  </defs>
+
+  <rect width="900" height="210" rx="14" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="1.5" />
+
+  
+  <path class="calligraphy-flourish" d="M 230 48 C 310 22, 390 64, 450 42 C 510 20, 590 64, 670 48" />
+  <text x="450" y="108" text-anchor="middle" class="hero-name">MOHAMMED FARHAN</text>
+  <text x="450" y="144" text-anchor="middle" class="hero-role">AI RESEARCH &amp; DEVELOPER  ||  AI CONTENT &amp; REALISM</text>
+  <path class="calligraphy-flourish" d="M 190 172 Q 450 156 710 172" />
+</svg>
