@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="178" viewBox="0 0 1100 178" role="img" aria-labelledby="title desc">
+  <title id="title">Tech and skills</title>
+  <desc id="desc">Animated skill cards for generative AI, machine learning, creative coding, and web development.</desc>
+  <defs>
+    <linearGradient id="border" x1="0" x2="1">
+      <stop stop-color="#00e5ff" stop-opacity=".65"/>
+      <stop offset=".5" stop-color="#8b5cf6" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ff2d95" stop-opacity=".65"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop stop-color="#00e5ff"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <style>
+      .card { animation: float 4s ease-in-out infinite; }
+      .c2 { animation-delay: -.8s }
+      .c3 { animation-delay: -1.6s }
+      .c4 { animation-delay: -2.4s }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      @keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-5px) } }
+      @keyframes pulse { 0%,100% { opacity: .45 } 50% { opacity: 1 } }
+    </style>
+  </defs>
+  <g class="card">
+    <rect x="12" y="18" width="260" height="132" rx="18" fill="#0c1425" stroke="url(#border)"/>
+    <circle cx="48" cy="56" r="19" fill="#102a39" stroke="#00e5ff" stroke-opacity=".7"/>
+    <path d="M48 43v26m-11-13h22m-19-9 16 18m0-18L40 65" stroke="#5ceaff" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="80" y="54" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="17" font-weight="700">Generative AI</text>
+    <text x="32" y="104" fill="#91a2c2" font-family="Arial,sans-serif" font-size="13">Prompting · Image generation</text>
+    <rect x="32" y="123" width="210" height="3" rx="2" fill="#27304a"/>
+    <rect class="pulse" x="32" y="123" width="152" height="3" rx="2" fill="url(#accent)"/>
+  </g>
+  <g class="card c2">
+    <rect x="288" y="18" width="260" height="132" rx="18" fill="#0c1425" stroke="url(#border)"/>
+    <circle cx="324" cy="56" r="19" fill="#211934" stroke="#a78bfa" stroke-opacity=".7"/>
+    <circle cx="324" cy="56" r="4" fill="#c4b5fd"/>
+    <circle cx="313" cy="48" r="2.5" fill="#a78bfa"/><circle cx="335" cy="48" r="2.5" fill="#a78bfa"/>
+    <circle cx="313" cy="64" r="2.5" fill="#a78bfa"/><circle cx="335" cy="64" r="2.5" fill="#a78bfa"/>
+    <path d="m316 50 5 4m6 0 5-4m-16 12 5-4m6 0 5 4" stroke="#a78bfa" stroke-width="1.2"/>
+    <text x="356" y="54" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="17" font-weight="700">Machine Learning</text>
+    <text x="308" y="104" fill="#91a2c2" font-family="Arial,sans-serif" font-size="13">Models · Research · Evaluation</text>
+    <rect x="308" y="123" width="210" height="3" rx="2" fill="#27304a"/>
+    <rect class="pulse" x="308" y="123" width="172" height="3" rx="2" fill="url(#accent)"/>
+  </g>
+  <g class="card c3">
+    <rect x="564" y="18" width="260" height="132" rx="18" fill="#0c1425" stroke="url(#border)"/>
+    <circle cx="600" cy="56" r="19" fill="#302117" stroke="#fbbf24" stroke-opacity=".7"/>
+    <path d="m594 47-7 9 7 9m12-18 7 9-7 9m-3-21-6 24" fill="none" stroke="#fcd34d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="632" y="54" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="17" font-weight="700">Creative Coding</text>
+    <text x="584" y="104" fill="#91a2c2" font-family="Arial,sans-serif" font-size="13">Visuals · Prototyping · Tools</text>
+    <rect x="584" y="123" width="210" height="3" rx="2" fill="#27304a"/>
+    <rect class="pulse" x="584" y="123" width="164" height="3" rx="2" fill="url(#accent)"/>
+  </g>
+  <g class="card c4">
+    <rect x="840" y="18" width="248" height="132" rx="18" fill="#0c1425" stroke="url(#border)"/>
+    <circle cx="876" cy="56" r="19" fill="#132b25" stroke="#34d399" stroke-opacity=".7"/>
+    <path d="m870 48-7 8 7 8m12-16 7 8-7 8m-3-19-6 22" fill="none" stroke="#6ee7b7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="908" y="54" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="17" font-weight="700">Web Development</text>
+    <text x="860" y="104" fill="#91a2c2" font-family="Arial,sans-serif" font-size="13">Web experiences · AI products</text>
+    <rect x="860" y="123" width="208" height="3" rx="2" fill="#27304a"/>
+    <rect class="pulse" x="860" y="123" width="150" height="3" rx="2" fill="url(#accent)"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="26" viewBox="0 0 1200 26" role="img" aria-label="Animated cyan and violet divider">
+  <defs>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop stop-color="#00e5ff" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#00e5ff"/>
+      <stop offset=".7" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#ff2d95" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .beam { animation: drift 5s ease-in-out infinite alternate; }
+      .spark { animation: blink 1.8s ease-in-out infinite; }
+      @keyframes drift { from { transform: translateX(-24px); opacity: .65 } to { transform: translateX(24px); opacity: 1 } }
+      @keyframes blink { 50% { opacity: .25 } }
+    </style>
+  </defs>
+  <path d="M0 13h1200" stroke="url(#line)" stroke-width="1"/>
+  <path class="beam" d="M90 13h1020" stroke="url(#line)" stroke-width="2" stroke-linecap="round"/>
+  <circle class="spark" cx="600" cy="13" r="3" fill="#d5faff"/>
+  <circle class="spark" cx="260" cy="13" r="1.8" fill="#00e5ff"/>
+  <circle class="spark" cx="940" cy="13" r="1.8" fill="#ff2d95"/>
+</svg>

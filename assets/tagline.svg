@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="72" viewBox="0 0 900 72" role="img" aria-labelledby="title">
+  <title id="title">Generative AI · Realism · Content · Web + AI</title>
+  <defs>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop stop-color="#00e5ff"/>
+      <stop offset=".5" stop-color="#9b7bff"/>
+      <stop offset="1" stop-color="#ff2d95"/>
+    </linearGradient>
+    <style>
+      .dot { animation: blink 1.2s steps(2,end) infinite; }
+      .text { animation: appear 1s ease-out both; }
+      @keyframes blink { 50% { opacity: .2 } }
+      @keyframes appear { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: translateY(0) } }
+    </style>
+  </defs>
+  <text class="text" x="450" y="34" text-anchor="middle" fill="#c6d3ec" font-family="JetBrains Mono,monospace" font-size="16" letter-spacing="2">GENERATIVE AI  ·  REALISM  ·  CONTENT  ·  WEB + AI</text>
+  <rect x="344" y="52" width="212" height="2" rx="1" fill="url(#line)"/>
+  <circle class="dot" cx="566" cy="53" r="3" fill="#00e5ff"/>
+</svg>
