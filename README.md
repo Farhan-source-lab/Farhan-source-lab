@@ -1,6 +1,6 @@
-# Hey, I'm Mohammed Farhan .
+# MOHAMMED FARHAN
 
-### Developer | Educator | AI Researcher
+### AI REEARCH & DEVELOPER || AI CONTENT & REALISM 
 
 I build intelligent web applications and digital learning platforms. I am passionate about bridging the gap between complex technology and accessible education.
 
